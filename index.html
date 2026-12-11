@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Profile — Demo</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f7f7f7; color: #171923; font-family: Georgia, "Times New Roman", serif; }
+  .browser { height: 190px; background: #303437; color: #f5f5f5; font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif; padding: 28px 7% 18px; }
+  .status { display:flex; justify-content:space-between; align-items:center; font-size:29px; font-weight:600; padding:0 4px 22px; }
+  .address-row { display:flex; align-items:center; gap:16px; }
+  .share, .dots { font-size:30px; color:#f1f1f1; }
+  .address { flex:1; text-align:center; background:#5b6064; border-radius:40px; padding:18px 10px; font-size:21px; font-weight:600; }
+  .page { max-width: 720px; margin: 46px auto 40px; padding: 48px 44px 56px; background:white; border-radius:28px; box-shadow:0 8px 36px rgba(0,0,0,.06); }
+  .name { font-size:42px; line-height:1.1; font-weight:bold; margin:0 0 22px; color:#090909; }
+  .school, .grade { color:#747780; font-size:25px; line-height:1.55; margin:0; }
+  hr { border:0; border-top:2px solid #e6e6e6; margin:38px 0 32px; }
+  h2 { font-size:30px; letter-spacing:1px; margin:0 0 26px; }
+  .field { margin:0 0 25px; }
+  .label { display:block; font-size:23px; font-weight:bold; color:#343946; margin-bottom:9px; }
+  .value { font-size:25px; line-height:1.45; overflow-wrap:anywhere; }
+  .notice { font: 12px/1.4 -apple-system, BlinkMacSystemFont, Arial, sans-serif; color:#686868; text-align:center; margin: 0 auto 18px; letter-spacing:.08em; }
+  @media (max-width:600px) {
+    .browser { height:190px; padding:28px 6% 18px; }
+    .page { margin:44px 6% 38px; padding:44px 28px 50px; border-radius:26px; }
+    .name { font-size:38px; }
+    .school,.grade { font-size:23px; }
+    h2 { font-size:28px; }
+    .label { font-size:21px; }
+    .value { font-size:23px; }
+  }
+</style>
+</head>
+<body>
+<header class="browser" aria-label="Illustrative browser header">
+  <div class="status"><span>7:48</span><span>●  ◔  Wi-Fi&nbsp; 32</span></div>
+  <div class="address-row"><span class="share">↥</span><div class="address">student-profile.demo</div><span class="dots">•••</span></div>
+</header>
+<main class="page">
+  <p class="notice">UNOFFICIAL DEMO PAGE · NOT AN OFFICIAL SCHOOL RECORD</p>
+  <h1 class="name">Kshaunish Sankpal</h1>
+  <p class="school">Dhruv Global School Sus</p>
+  <p class="grade">X-B</p>
+  <hr>
+  <h2>PUBLIC DETAILS</h2>
+  <div class="field"><span class="label">Primary Contact</span><div class="value">9820387577</div></div>
+  <div class="field"><span class="label">Blood Group</span><div class="value">A+</div></div>
+  <div class="field"><span class="label">Date of Birth</span><div class="value">11/11/2010</div></div>
+  <hr>
+  <h2>TRANSPORT</h2>
+  <div class="field"><span class="label">Pick up Bus Route</span><div class="value">R-41 - R-41 Yutika Apt, Vasant Vihar, Alabacitta, Vasant Vihar Towers, Baner</div></div>
+  <div class="field"><span class="label">Pick up Stop</span><div class="value">Yutika Apartments Gate, Near Anisha Preschool</div></div>
+  <div class="field"><span class="label">Drop off Bus Route</span><div class="value">R-41 - R-41 Yutika Apt, Vasant Vihar, Alabacitta, Vasant Vihar Towers, Baner</div></div>
+  <div class="field"><span class="label">Drop off Stop</span><div class="value">Yutika Apartments Gate, Near Anisha Preschool</div></div>
+</main>
+</body>
+</html>
